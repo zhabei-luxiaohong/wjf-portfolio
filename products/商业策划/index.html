@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商业策划 · Prompt 模板</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',"PingFang SC","Microsoft YaHei",sans-serif;background:#f8f9fb;color:#1a1a2e;line-height:1.7}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 64px}
+  .back{color:#1e2bfa;text-decoration:none;font-size:13px;margin-bottom:24px;display:inline-block;font-weight:600}
+  .src{font-size:11px;color:#999;margin-left:6px;font-weight:400}
+  .hero{background:#fff;border:1px solid #e8ecf2;border-radius:12px;padding:32px;margin-bottom:28px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+  .hero .label{font-size:11px;color:#1e2bfa;font-weight:700;letter-spacing:1.5px;margin-bottom:8px}
+  .hero h1{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:24px;font-weight:700;margin-bottom:4px}
+  .hero p{font-size:14px;color:#555}
+  .section{background:#fff;border:1px solid #e8ecf2;border-radius:8px;padding:24px;margin-bottom:16px}
+  .section h3{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:15px;font-weight:700;margin-bottom:10px;color:#1e2bfa}
+  .section p{font-size:14px;color:#333;line-height:1.7;margin-bottom:6px}
+  .section strong{color:#1a1a2e}
+  .prompt-box{background:#f0f3ff;border:1px solid #d0d8ff;border-radius:8px;padding:14px 16px;margin:10px 0;font-size:13px;color:#333;line-height:1.6}
+  .prompt-box .pl{font-size:10px;color:#1e2bfa;font-weight:700;letter-spacing:1px;margin-bottom:4px}
+  .prompt-box pre{white-space:pre-wrap;font-family:'SF Mono',Monaco,monospace;font-size:12px;color:#444;margin:0}
+  .check{font-size:12px;color:#888;margin-top:6px;padding-left:10px;border-left:2px solid #ddd}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+  th{background:#f0f3ff;color:#1e2bfa;padding:6px 10px;text-align:left;font-weight:600;font-size:12px}
+  td{padding:6px 10px;border-bottom:1px solid #e8ecf2;vertical-align:top}
+  .viz{width:100%;max-width:720px;margin-bottom:16px;display:block}
+  .stat-row{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+  .stat-item{flex:1;min-width:80px;background:#f0f3ff;border-radius:8px;padding:12px 8px;text-align:center}
+  .stat-item .val{font-size:20px;font-weight:700;color:#1e2bfa}
+  .stat-item .lbl{font-size:10px;color:#888;margin-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../index.html">← 作品集</a>
+
+<div class="hero">
+  <div class="label">Prompt 模板</div>
+  <h1>市场调研商业策划</h1>
+  <p>基于 CMAU 体系的完整商业策划 Prompt。V1.0，已通过嘉和一品品牌年轻化项目实战验证。<span class="src">[来源：Prompt模板_市场调研商业策划.md]</span></p>
+
+  <!-- Six Phase Timeline SVG -->
+  <svg viewBox="0 0 720 200" class="viz">
+    <defs>
+      <linearGradient id="phase1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1e2bfa"/><stop offset="100%" stop-color="#4d5cff"/></linearGradient>
+      <linearGradient id="phase2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4d5cff"/><stop offset="100%" stop-color="#7a85ff"/></linearGradient>
+      <linearGradient id="phase3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a85ff"/><stop offset="100%" stop-color="#a3abff"/></linearGradient>
+      <linearGradient id="phase4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#a3abff"/><stop offset="100%" stop-color="#c7ccff"/></linearGradient>
+      <linearGradient id="phase5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c7ccff"/><stop offset="100%" stop-color="#dde0ff"/></linearGradient>
+      <linearGradient id="phase6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#dde0ff"/><stop offset="100%" stop-color="#f0f1ff"/></linearGradient>
+    </defs>
+    <!-- Top row: phases 1-3 -->
+    <rect x="10" y="10" width="225" height="55" rx="8" fill="url(#phase1)"/>
+    <text x="122" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Phase 1 · 调研设计</text>
+    <text x="122" y="50" text-anchor="middle" font-size="9" fill="#d0d0ff">问卷V1→V4迭代 · G*Power样本量</text>
+    <text x="122" y="62" text-anchor="middle" font-size="9" fill="#d0d0ff">MAP框架 · PSM定价 · JTBD需求</text>
+
+    <text x="240" y="40" font-size="16" fill="#1e2bfa">▸</text>
+
+    <rect x="255" y="10" width="225" height="55" rx="8" fill="url(#phase2)"/>
+    <text x="367" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Phase 2 · 数据收集与清洗</text>
+    <text x="367" y="50" text-anchor="middle" font-size="9" fill="#e0e0ff">预调查50-100份 · 正式400+份</text>
+    <text x="367" y="62" text-anchor="middle" font-size="9" fill="#e0e0ff">注意力检测 · 信效度(α>0.7, KMO>0.7)</text>
+
+    <text x="485" y="40" font-size="16" fill="#4d5cff">▸</text>
+
+    <rect x="500" y="10" width="210" height="55" rx="8" fill="url(#phase3)"/>
+    <text x="605" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Phase 3 · 数据分析</text>
+    <text x="605" y="50" text-anchor="middle" font-size="9" fill="#e8e8ff">描述统计 · 推断统计(t/ANOVA/回归)</text>
+    <text x="605" y="62" text-anchor="middle" font-size="9" fill="#e8e8ff">因子分析 · 聚类 · 三角验证</text>
+
+    <!-- Bottom row: phases 4-6 -->
+    <rect x="10" y="95" width="225" height="55" rx="8" fill="url(#phase4)"/>
+    <text x="122" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Phase 4 · 策略设计</text>
+    <text x="122" y="135" text-anchor="middle" font-size="9" fill="#f0f0ff">STP-AHP(CR<0.1) · 4P营销组合</text>
+    <text x="122" y="147" text-anchor="middle" font-size="9" fill="#f0f0ff">TOPSIS运营排序 · NPV/IRR/ROI</text>
+
+    <text x="240" y="125" font-size="16" fill="#a3abff">▸</text>
+
+    <rect x="255" y="95" width="225" height="55" rx="8" fill="url(#phase5)"/>
+    <text x="367" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Phase 5 · 报告撰写</text>
+    <text x="367" y="135" text-anchor="middle" font-size="9" fill="#f5f5ff">执行摘要→市场分析→策划方案→结论</text>
+    <text x="367" y="147" text-anchor="middle" font-size="9" fill="#f5f5ff">每个结论有数据来源 · 图表编号规范</text>
+
+    <text x="485" y="125" font-size="16" fill="#c7ccff">▸</text>
+
+    <rect x="500" y="95" width="210" height="55" rx="8" fill="url(#phase6)"/>
+    <text x="605" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a2e">Phase 6 · 答辩准备</text>
+    <text x="605" y="135" text-anchor="middle" font-size="9" fill="#666">10-15页PPT · 关键数据可视化</text>
+    <text x="605" y="147" text-anchor="middle" font-size="9" fill="#666">Q&A预设5-10题</text>
+
+    <!-- Bottom annotation -->
+    <text x="360" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#1e2bfa">每阶段含强制校验问题 · AI 必须通过质量检查才能进入下一步</text>
+  </svg>
+</div>
+
+<div class="stat-row">
+  <div class="stat-item"><div class="val">6</div><div class="lbl">阶段</div></div>
+  <div class="stat-item"><div class="val">MAP</div><div class="lbl">框架</div></div>
+  <div class="stat-item"><div class="val">STP</div><div class="lbl">战略定位</div></div>
+  <div class="stat-item"><div class="val">4P</div><div class="lbl">营销组合</div></div>
+  <div class="stat-item"><div class="val">1</div><div class="lbl">实战验证</div></div>
+</div>
+
+<div class="section">
+  <h3>总体架构<span class="src">[来源：同上 L1-8]</span></h3>
+  <p>角色定位：资深市场调研与商业策划专家。工作风格：数据驱动、方法论严谨、策略可落地、诚实披露局限性。使用方式：复制 Prompt 模板，替换 [ ] 中的内容，发送给 AI 即可。</p>
+  <p><strong>实战验证：</strong>基于 CMAU 嘉和一品品牌年轻化商业策划项目完整验证。<span class="src">[来源：同上 L5]</span></p>
+</div>
+
+<div class="section">
+  <h3>角色与能力设定<span class="src">[来源：同上 L14-24]</span></h3>
+  <div class="prompt-box">
+    <div class="pl">角色定义</div>
+    <pre>你是一位资深市场调研与商业策划专家，拥有以下能力：
+- 市场调研全流程设计（MAP-CHOOSE-VALIDATE框架）
+- 数据分析（描述统计、推断统计、多变量分析、三角验证）
+- 战略规划（STP-AHP、4P目标规划、TOPSIS运营排序）
+- 商业策划报告撰写（学术规范+商业落地）
+- 答辩PPT制作
+
+你的工作风格：数据驱动、方法论严谨、策略可落地、诚实披露局限性。</pre>
+  </div>
+</div>
+
+<div class="section">
+  <h3>工作流程：六阶段法<span class="src">[来源：同上 L52-L265]</span></h3>
+  <table>
+    <tr><th>Phase</th><th>内容</th></tr>
+    <tr><td>Phase 1</td><td><strong>准备与调研设计</strong>——项目启动、二手数据搜集（TAM/SAM/SOM估算、PEST分析）、问卷设计（MAP框架+PSM+JTBD，V1→V4迭代审查）、深度访谈提纲、研究设计审查（G*Power样本量计算、有效性威胁分析）</td></tr>
+    <tr><td>Phase 2</td><td><strong>数据收集与清洗</strong>——预调查50-100份、正式调查400+份、深度访谈3-5人。数据清洗（注意力检测、作答时间、全选同一选项剔除）。信效度检验（Cronbach's α > 0.7, KMO > 0.7）</td></tr>
+    <tr><td>Phase 3</td><td><strong>数据分析</strong>——描述统计（频率/集中趋势/离散/交叉分析）、推断统计（t检验/ANOVA/卡方/回归/因子分析/聚类）、三角验证（一手+二手+社媒三源验证）</td></tr>
+    <tr><td>Phase 4</td><td><strong>策略设计</strong>——PEST+波特五力+SWOT、STP战略（AHP层次分析法，CR < 0.1）、4P营销组合、运营计划（TOPSIS策略排序+PERT/CPM）、财务预算（NPV/IRR/ROI+敏感性分析）</td></tr>
+    <tr><td>Phase 5</td><td><strong>报告撰写</strong>——执行摘要→市场研究分析→商业策划方案→结论展望→附录。图表要求：STP战略图、4P策略图、服务蓝图、财务预测图。每个结论有数据来源</td></tr>
+    <tr><td>Phase 6</td><td><strong>答辩准备</strong>——10-15页PPT，逻辑主线（问题→分析→策略→验证），数据可视化，Q&A预设5-10题</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <h3>关键技术细节<span class="src">[来源：同上 L74-101, L270-289]</span></h3>
+  <p><strong>问卷设计迭代（V1→V4）：</strong>理论审查（科特勒营销管理、里斯定位理论）→ 统计审查（功效分析G*Power、检验选择、效应量）→ 质量控制（注意力检测题、反向题、作答时间监控）→ 跨文件一致性检查。<span class="src">[来源：同上 L92-97]</span></p>
+  <p><strong>数据质量保障：</strong>样本量≥400份（预调查≥50份），Cronbach's α ≥ 0.7，KMO ≥ 0.7，注意力题正确率 ≥ 95%。如果数据质量低（α < 0.6）：诚实披露局限性、补充二手数据三角验证、定位为验证性研究、描述统计为主。<span class="src">[来源：同上 L270-276]</span></p>
+  <p><strong>统计报告规范：</strong>统计量 + df + p值 + 效应量 + 95%CI + 实际意义。p < 0.05(*)、p < 0.01(**)、p < 0.001(***)。<span class="src">[来源：同上 L280-282]</span></p>
+</div>
+
+<div class="section">
+  <h3>关键经验<span class="src">[来源：同上 L298-306]</span></h3>
+  <p>1. 数据质量是生命线——预调查必须做、注意力题必须有、作答时间必须看、信效度必须检<br>
+  2. 三角验证是保障——一手+二手+社媒三源验证，定量+定性方法互补<br>
+  3. 方法论要严谨——理论依据明确、分析方法科学、结论有数据支撑、局限性诚实披露<br>
+  4. 策略要可落地——预算合理、时间可行、资源匹配、风险预案<br>
+  5. 报告要讲故事——问题→分析→策略→验证，逻辑主线清晰<br>
+  6. 答辩要数据说话——关键数据可视化、突出独特洞察、准备Q&A</p>
+</div>
+
+<div class="section">
+  <h3>适用场景<span class="src">[来源：同上 L329-344]</span></h3>
+  <p>市场调研竞赛（CMAU、挑战杯、大创）· 企业咨询项目（品牌策划、市场进入、产品策略）· MBA课程作业（市场营销、战略管理、商业策划）· 创业项目（市场验证、商业模式设计）</p>
+  <p style="font-size:12px;color:#888">预期产出：商业策划报告（5000-10000字）+ 答辩PPT（10-15页）+ 关键图表（5-8张PNG）+ 完整数据分析报告。AI生成时间：每个Phase 30-60分钟，总计3-6小时。</p>
+</div>
+
+<a class="back" href="../../index.html" style="margin-top:16px">← 作品集</a>
+</div>
+</body>
+</html>

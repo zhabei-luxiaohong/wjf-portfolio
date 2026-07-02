@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商业分析 · 蒸馏产物</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',"PingFang SC","Microsoft YaHei",sans-serif;background:#f8f9fb;color:#1a1a2e;line-height:1.7}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 64px}
+  .back{color:#1e2bfa;text-decoration:none;font-size:13px;margin-bottom:24px;display:inline-block;font-weight:600}
+  .src{font-size:11px;color:#999;margin-left:6px;font-weight:400}
+  .hero{background:#fff;border:1px solid #e8ecf2;border-radius:12px;padding:32px;margin-bottom:28px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+  .hero .label{font-size:11px;color:#1e2bfa;font-weight:700;letter-spacing:1.5px;margin-bottom:8px}
+  .hero h1{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:24px;font-weight:700;margin-bottom:4px}
+  .hero p{font-size:14px;color:#555}
+  .analysis{background:#fff;border:1px solid #e8ecf2;border-radius:8px;padding:24px;margin-bottom:20px}
+  .analysis h3{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:16px;font-weight:700;margin-bottom:4px}
+  .analysis .meta{font-size:12px;color:#1e2bfa;font-weight:600;margin-bottom:14px}
+  .analysis p{font-size:14px;color:#333;line-height:1.7;margin-bottom:8px}
+  .analysis strong{color:#1a1a2e}
+  .segment{margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #f0f0f0}
+  .segment:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .insight{background:#f0f3ff;border-left:3px solid #1e2bfa;padding:14px 18px;margin-top:12px;border-radius:0 8px 8px 0;font-size:14px}
+  .tool{background:#f8f9fb;border:1px solid #e8ecf2;border-radius:8px;padding:12px 14px;margin-top:10px;font-size:13px}
+  .tool .tn{font-weight:700;color:#1e2bfa;margin-bottom:2px}
+  table{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0}
+  th{background:#f0f3ff;color:#1e2bfa;padding:6px 10px;text-align:left;font-weight:600}
+  td{padding:6px 10px;border-bottom:1px solid #e8ecf2;vertical-align:top}
+  .viz{width:100%;max-width:720px;margin-bottom:16px;display:block}
+  .stat-row{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+  .stat-item{flex:1;min-width:80px;background:#f0f3ff;border-radius:8px;padding:12px 8px;text-align:center}
+  .stat-item .val{font-size:20px;font-weight:700;color:#1e2bfa}
+  .stat-item .lbl{font-size:10px;color:#888;margin-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../index.html">← 作品集</a>
+
+<div class="hero">
+  <div class="label">蒸馏产物</div>
+  <h1>商业分析</h1>
+  <p>50+集播客蒸馏中的代表性分析。每篇结构：核心命题 → 论证链 → 可复用工具。<span class="src">[来源：蒸馏产物目录 50+个文件]</span></p>
+
+  <!-- Coverage Map SVG -->
+  <svg viewBox="0 0 720 180" class="viz">
+    <text x="360" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1e2bfa">六大行业覆盖 · 100+可复用分析工具</text>
+    <!-- Row 1 -->
+    <rect x="20" y="32" width="210" height="38" rx="6" fill="#1e2bfa" opacity="0.9"/>
+    <text x="125" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">供应链·快时尚</text>
+    <text x="125" y="62" text-anchor="middle" font-size="9" fill="#d0d0ff">Shein · 耐克代工厂</text>
+    <rect x="240" y="32" width="210" height="38" rx="6" fill="#1e2bfa" opacity="0.7"/>
+    <text x="345" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">餐饮·加盟</text>
+    <text x="345" y="62" text-anchor="middle" font-size="9" fill="#d0d0ff">萨莉亚 · 特许经营</text>
+    <rect x="460" y="32" width="240" height="38" rx="6" fill="#1e2bfa" opacity="0.5"/>
+    <text x="580" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">科技·AI</text>
+    <text x="580" y="62" text-anchor="middle" font-size="9" fill="#d0d0ff">DeepSeek · 魔球方法论</text>
+    <!-- Row 2 -->
+    <rect x="20" y="82" width="210" height="38" rx="6" fill="#1e2bfa" opacity="0.5"/>
+    <text x="125" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">消费·IP</text>
+    <text x="125" y="112" text-anchor="middle" font-size="9" fill="#d0d0ff">玲娜贝儿 · 蕉下招股书</text>
+    <rect x="240" y="82" width="210" height="38" rx="6" fill="#1e2bfa" opacity="0.4"/>
+    <text x="345" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">宏观·战略</text>
+    <text x="345" y="112" text-anchor="middle" font-size="9" fill="#d0d0ff">日美贸易战 · 大众CEO</text>
+    <rect x="460" y="82" width="240" height="38" rx="6" fill="#1e2bfa" opacity="0.3"/>
+    <text x="580" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#1e2bfa">金融·地产</text>
+    <text x="580" y="112" text-anchor="middle" font-size="9" fill="#888">REITs · 免税店</text>
+    <!-- Bottom row: methodology pillars -->
+    <text x="180" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#1e2bfa">六步法驱动</text>
+    <text x="180" y="172" text-anchor="middle" font-size="9" fill="#888">从"我"进入→找矛盾→拉因果链→放对照物→推到边界→收在案例之上</text>
+    <text x="540" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#1e2bfa">数据纪律</text>
+    <text x="540" y="172" text-anchor="middle" font-size="9" fill="#888">任何数字有来源 · 不凭记忆写数字 · 无来源标注为估算</text>
+  </svg>
+</div>
+
+<div class="stat-row">
+  <div class="stat-item"><div class="val">50+</div><div class="lbl">篇分析</div></div>
+  <div class="stat-item"><div class="val">6</div><div class="lbl">大行业</div></div>
+  <div class="stat-item"><div class="val">100+</div><div class="lbl">分析工具</div></div>
+  <div class="stat-item"><div class="val">3-5K</div><div class="lbl">字/篇</div></div>
+</div>
+
+<div class="analysis">
+  <h3>Shein：六边形战士</h3>
+  <div class="meta">ep_045 · 2021年度盘点「最神秘独角兽SHEIN」<span class="src">[来源：ep_045_蒸馏.md]</span></div>
+
+  <div class="segment">
+    <p><strong>核心命题：</strong>Shein不是"中国的ZARA"，是六边形战士——供应链、数字化、营销、物流、时机、基因，六条边同时发力。单独一条边都不构成壁垒，六条边组合起来才是。<span class="src">[来源：同上 L9]</span></p>
+  </div>
+
+  <div class="segment">
+    <p><strong>小单快反的极致：</strong>首批只下单100-200件上线测试，爆款立即补单5000件，滞销款立即停产。从设计到上架7天（ZARA要3周）。不是供应链更快，是"小单快反"的风险结构不同——每一款都是MVP。<span class="src">[来源：同上 L31]</span></p>
+  </div>
+
+  <div class="segment">
+    <p><strong>飞轮启动顺序：</strong>外贸基因→数字化派单系统（直接管工厂生产线）→腰部KOL投放（请1000个素人各发一条，不请百万粉丝头部）。前三条边走了七年才跑通，后三条（营销→物流→时机）只是把飞轮加速。<span class="src">[来源：同上 L27]</span></p>
+  </div>
+
+  <div class="insight">
+    <strong>核心判断：</strong>每条边单独看都不构成壁垒——六条边合在一起的系统效应才是真正的护城河。此飞轮并非同时启动，而是按顺序启动：先有基因→供应链→数字化这个铁三角，才有资格谈营销、物流和时机。<span class="src">[来源：同上 L27]</span>
+  </div>
+</div>
+
+<div class="analysis">
+  <h3>星巴克：创始人阴影下的继任陷阱</h3>
+  <div class="meta">ep_082 · 星巴克换帅：舒尔茨的影子<span class="src">[来源：ep_082_蒸馏.md]</span></div>
+
+  <div class="segment">
+    <p><strong>核心命题：</strong>2022年舒尔茨亲自制定"重塑计划"——中国门店6000→9000、营收翻倍——然后把这个不可能完成的任务交给继任者纳思瀚。纳思瀚当然完不成，于是被免职。星巴克的真正问题不是CEO不够格——是创始人从未真正离开。<span class="src">[来源：同上 L10]</span></p>
+  </div>
+
+  <div class="segment">
+    <p><strong>生意本质：</strong>星巴克不是在卖咖啡，是在卖"第三空间"——一个介于家和办公室之间、可以坐一下午不被打扰的地方。瑞幸是"拿了就走"的效率模型，星巴克是"坐下来就不想走"的体验模型。中国6000→9000店目标自我矛盾——低线城市无法复制一线单店收入。你可以在任何地方开"拿了就走"的咖啡店，但无法在任何地方撑起一个"第三空间"。<span class="src">[来源：同上 L26]</span></p>
+  </div>
+
+  <div class="insight">
+    <strong>机制：</strong>传奇创始人挑选继任者的经典困境——他要找一个能"接班"的人，但"接班"本身就意味着继承他的意志，而不是挑战它。任何独立判断都会被视为"偏离方向"。创始人离开但不离开——舒尔茨退了职但不退影响力。<span class="src">[来源：同上 L34]</span>
+  </div>
+
+  <div class="tool">
+    <div class="tn">提取工具：创始人阴影下的继任陷阱检测</div>
+    三个信号：①CEO在创始人和外部空降之间反复摇摆→创始人从未真正放手；②创始人离任后仍"事无巨细关注公司事务"→继任者没有独立决策空间；③继任者的任期越来越短→创始人失去耐心的速度在加快。<span class="src">[来源：ep_082_蒸馏.md L48-50]</span>
+  </div>
+</div>
+
+<div class="section" style="background:#fff;border:1px solid #e8ecf2;border-radius:8px;padding:24px;margin-bottom:20px">
+  <h3>覆盖范围<span class="src">[来源：蒸馏产物目录 50+个文件 及 商业蒸馏方法论 §工具库索引]</span></h3>
+  <table>
+    <tr><th>类别</th><th>代表分析</th><th>来源</th></tr>
+    <tr><td>供应链·快时尚</td><td>Shein六边形壁垒、耐克代工厂品牌化</td><td>ep_045, ep_068</td></tr>
+    <tr><td>餐饮·加盟</td><td>萨莉亚极致翻台率、特许经营契约模型</td><td>ep_077, ep_078</td></tr>
+    <tr><td>科技·AI</td><td>DeepSeek架构省钱、魔球方法论迁移</td><td>ep_069, ep_070</td></tr>
+    <tr><td>消费·IP</td><td>玲娜贝儿20年孵化、蕉下招股书去包装</td><td>ep_038, ep_075</td></tr>
+    <tr><td>宏观·战略</td><td>日美贸易战产业转移、大众CEO治理困境</td><td>ep_074, ep_080</td></tr>
+    <tr><td>金融·地产</td><td>REITs轻资产转型、免税店护城河分层</td><td>ep_063</td></tr>
+  </table>
+  <p style="margin-top:10px;font-size:13px;color:#666">从蒸馏中标准化提取 <strong>100+个可复用商业分析工具</strong>，按六步法和叙事工艺组织。<span class="src">[来源：商业蒸馏方法论 §工具库索引]</span></p>
+</div>
+
+<a class="back" href="../../index.html" style="margin-top:16px">← 作品集</a>
+</div>
+</body>
+</html>

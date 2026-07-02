@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>播客蒸馏 · 工作流</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',"PingFang SC","Microsoft YaHei",sans-serif;background:#f8f9fb;color:#1a1a2e;line-height:1.7}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 64px}
+  .back{color:#1e2bfa;text-decoration:none;font-size:13px;margin-bottom:24px;display:inline-block;font-weight:600}
+  .src{font-size:11px;color:#999;margin-left:6px;font-weight:400}
+  .hero{background:#fff;border:1px solid #e8ecf2;border-radius:12px;padding:32px;margin-bottom:28px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+  .hero .label{font-size:11px;color:#1e2bfa;font-weight:700;letter-spacing:1.5px;margin-bottom:8px}
+  .hero h1{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:24px;font-weight:700;margin-bottom:4px}
+  .section{background:#fff;border:1px solid #e8ecf2;border-radius:8px;padding:24px;margin-bottom:16px}
+  .section h3{font-family:'Space Grotesk',"PingFang SC",sans-serif;font-size:15px;font-weight:700;margin-bottom:10px;color:#1e2bfa}
+  .section p{font-size:14px;color:#333;line-height:1.7;margin-bottom:6px}
+  .section strong{color:#1a1a2e}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+  th{background:#f0f3ff;color:#1e2bfa;padding:8px 12px;text-align:left;font-weight:600;font-size:12px}
+  td{padding:8px 12px;border-bottom:1px solid #e8ecf2;vertical-align:top}
+  .flow-row{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin:12px 0}
+  .flow-step{background:#f0f3ff;padding:6px 12px;border-radius:6px;font-size:12px;font-weight:600;color:#1e2bfa}
+  .flow-arrow{color:#999;font-size:12px}
+  .callout{background:#f0f3ff;border-left:3px solid #1e2bfa;padding:14px 18px;margin:10px 0;border-radius:0 8px 8px 0;font-size:13px}
+  .tool{background:#f8f9fb;border:1px solid #e8ecf2;border-radius:8px;padding:14px;margin-bottom:10px}
+  .tool .tn{font-weight:700;font-size:14px;margin-bottom:4px}
+  .tool .td{font-size:13px;color:#555;line-height:1.6}
+  .viz{width:100%;max-width:720px;margin-bottom:16px;display:block}
+  .stat-row{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0}
+  .stat-item{flex:1;min-width:100px;background:#f0f3ff;border-radius:8px;padding:14px;text-align:center}
+  .stat-item .val{font-size:22px;font-weight:700;color:#1e2bfa}
+  .stat-item .lbl{font-size:11px;color:#888;margin-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../index.html">← 作品集</a>
+
+<div class="hero">
+  <div class="label">工作流</div>
+  <h1>播客蒸馏</h1>
+  <span class="src">[来源：商业蒸馏方法论_从播客到自主分析框架.md v3.17]</span>
+
+  <!-- Pipeline Flowchart SVG -->
+  <svg viewBox="0 0 720 145" class="viz">
+    <defs>
+      <marker id="arr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e2bfa"/></marker>
+    </defs>
+    <rect x="8" y="36" width="118" height="46" rx="8" fill="#f0f3ff" stroke="#1e2bfa" stroke-width="1.5"/>
+    <text x="67" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a2e">原始音频</text>
+    <text x="67" y="72" text-anchor="middle" font-size="10" fill="#888">mp3/m4a</text>
+    <line x1="130" y1="59" x2="158" y2="59" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr)"/>
+    <rect x="162" y="36" width="118" height="46" rx="8" fill="#f0f3ff" stroke="#1e2bfa" stroke-width="1.5"/>
+    <text x="221" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a2e">AI 转录</text>
+    <text x="221" y="72" text-anchor="middle" font-size="10" fill="#888">mlx-whisper</text>
+    <line x1="284" y1="59" x2="312" y2="59" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr)"/>
+    <rect x="316" y="36" width="118" height="46" rx="8" fill="#f0f3ff" stroke="#1e2bfa" stroke-width="1.5"/>
+    <text x="375" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a2e">质量审计</text>
+    <text x="375" y="72" text-anchor="middle" font-size="10" fill="#888">8项自动检查</text>
+    <line x1="438" y1="59" x2="466" y2="59" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr)"/>
+    <rect x="470" y="36" width="118" height="46" rx="8" fill="#1e2bfa" stroke="#1e2bfa" stroke-width="1.5"/>
+    <text x="529" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">六步蒸馏</text>
+    <text x="529" y="72" text-anchor="middle" font-size="10" fill="#e0e0ff">核心引擎</text>
+    <line x1="592" y1="59" x2="620" y2="59" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr)"/>
+    <rect x="624" y="36" width="88" height="46" rx="8" fill="#f0f3ff" stroke="#1e2bfa" stroke-width="1.5"/>
+    <text x="668" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a2e">工具提取</text>
+    <text x="668" y="72" text-anchor="middle" font-size="10" fill="#888">100+工具</text>
+    <text x="360" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="#1e2bfa">12环节全自动管线</text>
+    <text x="360" y="116" text-anchor="middle" font-size="10" fill="#888">每环节有硬性质量尺度 · 不合格自动打回修正 · Agent自主完成全部环节</text>
+  </svg>
+</div>
+
+<div class="stat-row">
+  <div class="stat-item"><div class="val">50+</div><div class="lbl">集蒸馏产出</div></div>
+  <div class="stat-item"><div class="val">12</div><div class="lbl">环节全自动</div></div>
+  <div class="stat-item"><div class="val">8</div><div class="lbl">项质量门禁</div></div>
+  <div class="stat-item"><div class="val">90%+</div><div class="lbl">Agent完成率</div></div>
+  <div class="stat-item"><div class="val">100+</div><div class="lbl">可复用工具</div></div>
+</div>
+
+<div class="section">
+  <h3>六步法详解<span class="src">[来源：同上 §第一步至第六步]</span></h3>
+
+  <!-- Six Steps Diagram SVG -->
+  <svg viewBox="0 0 720 300" class="viz">
+    <defs>
+      <marker id="arr2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1e2bfa"/></marker>
+    </defs>
+    <rect x="30" y="20" width="100" height="80" rx="6" fill="#1e2bfa"/>
+    <text x="80" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Step 1</text>
+    <text x="80" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">从"我"进入</text>
+    <text x="80" y="80" text-anchor="middle" font-size="9" fill="#c0c0ff">9种入口</text>
+
+    <line x1="135" y1="60" x2="160" y2="60" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+    <rect x="164" y="20" width="100" height="80" rx="6" fill="#1e2bfa" opacity="0.85"/>
+    <text x="214" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Step 2</text>
+    <text x="214" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">找矛盾</text>
+    <text x="214" y="80" text-anchor="middle" font-size="9" fill="#c0c0ff">4种悖论</text>
+
+    <line x1="269" y1="60" x2="294" y2="60" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+    <rect x="298" y="20" width="100" height="80" rx="6" fill="#1e2bfa" opacity="0.7"/>
+    <text x="348" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Step 3</text>
+    <text x="348" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">拉因果链</text>
+    <text x="348" y="80" text-anchor="middle" font-size="9" fill="#c0c0ff">2种结构</text>
+
+    <line x1="403" y1="60" x2="428" y2="60" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+    <rect x="432" y="20" width="100" height="80" rx="6" fill="#1e2bfa" opacity="0.55"/>
+    <text x="482" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Step 4</text>
+    <text x="482" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">放对照物</text>
+    <text x="482" y="80" text-anchor="middle" font-size="9" fill="#c0c0ff">三角定位</text>
+
+    <line x1="537" y1="60" x2="562" y2="60" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+    <rect x="566" y="20" width="100" height="80" rx="6" fill="#1e2bfa" opacity="0.4"/>
+    <text x="616" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Step 5</text>
+    <text x="616" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">推到边界</text>
+    <text x="616" y="80" text-anchor="middle" font-size="9" fill="#c0c0ff">4种断裂</text>
+
+    <!-- Bottom row: Step 6 alone + data discipline -->
+    <line x1="616" y1="100" x2="500" y2="150" stroke="#1e2bfa" stroke-width="1.5" marker-end="url(#arr2)" stroke-dasharray="4,3"/>
+    <rect x="350" y="150" width="160" height="50" rx="8" fill="#1e2bfa" opacity="0.9"/>
+    <text x="430" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Step 6 · 收在案例之上</text>
+    <text x="430" y="190" text-anchor="middle" font-size="10" fill="#d0d0ff">6种收束 · 9种收尾表情</text>
+
+    <!-- Data discipline baseline -->
+    <rect x="30" y="230" width="660" height="40" rx="6" fill="#fffbf0" stroke="#f0c040" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="360" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#b08020">第零步：数据纪律 — 任何数字主张必须有来源，不能凭记忆写数字</text>
+  </svg>
+
+  <p><strong>第一步·从"我"进入：</strong>九种入口——消费者、外行人、从业者、处境中的人、新闻事件、故事型、数据冲击等。开场先给观众一个身份。<span class="src">[来源：同上 L34-48]</span></p>
+
+  <p><strong>第二步·找一个可触摸的矛盾：</strong>四种矛盾类型——规模悖论（X很小但Y很大）、认知悖论（都知道X但不知道Y）、归因悖论（都以为是X其实是Y）、同步矛盾（X在涨但Y在跌）。<span class="src">[来源：同上 L52-63]</span></p>
+
+  <p><strong>第三步·拉一条因果链：</strong>两种因果结构——渐进积累型（前置累积→核心动作→外部浪）和休眠突变型（漫长平台期→单点触发→急剧上升）。三种推进结构——三层逐级扩大、正反双面推进、时间线推进。<span class="src">[来源：同上 L92-115]</span></p>
+
+  <p><strong>第四步·放一个对照物：</strong>和分析对象在关键维度上相同，但在你关心的变量上相反。三对照物三角定位法——照妖镜（同行业关键变量相反）、望远镜（不同行业逻辑相同）、显微镜（同一结构性规律极致版）。<span class="src">[来源：同上 L120-143]</span></p>
+
+  <p><strong>第五步·推到边界：</strong>四种断裂方式——外部假设断裂、内部能力缺失、结构性变量改变、金融风险断裂。最少问两种。<span class="src">[来源：同上 L148-158]</span></p>
+
+  <p><strong>第六步·收在案例之上：</strong>六种收束——往上走、往外推、收在方法上、收在理论上、品牌口号式、品牌价值观式。另有九种收尾表情可选。<span class="src">[来源：同上 L162-229]</span></p>
+</div>
+
+<div class="section">
+  <h3>叙事工艺<span class="src">[来源：同上 §第四部分 叙事工艺]</span></h3>
+  <table>
+    <tr><th>维度</th><th>要点</th></tr>
+    <tr><td>开场</td><td>7种技巧：先逛后讲、元叙事、先给标签、自嘲过渡、对比冲击、个人困惑、场景即隐喻</td></tr>
+    <tr><td>节奏</td><td>开场慢→核心分析快→段落结束慢→收尾前先快后慢</td></tr>
+    <tr><td>收尾</td><td>9种技巧：逻辑闭环、时间拉伸、还原到基本主体、二元概括、拆解标签、反直觉终点等</td></tr>
+    <tr><td>过渡</td><td>7种过渡技巧：用数据做桥、用人做桥、用问题做桥、否定再肯定、问题升级、回到起点等</td></tr>
+    <tr><td>数据</td><td>一次一个数字，给数字配参照系，先讲意义再讲数字，数字精确到让人信</td></tr>
+    <tr><td>比喻</td><td>不在开场抛比喻，让比喻在分析中生长，数字即象征，行为即隐喻</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <h3>实战案例：ep_082 星巴克换帅<span class="src">[来源：ep_082_蒸馏.md]</span></h3>
+
+  <div class="callout">
+    <strong>核心命题：</strong>星巴克两年内第二次换CEO。舒尔茨说"增长掩盖错误，成功滋生傲慢"——但这句话可能首先适用于他自己。2022年他亲自制定了"重塑计划"——中国门店6000→9000、营收翻倍——然后把这个不可能完成的任务交给继任者。继任者完不成，被免职。星巴克的真正问题不是CEO不够格——是创始人从未真正离开。<span class="src">[来源：ep_082_蒸馏.md L10]</span>
+  </div>
+
+  <p><strong>引子：</strong>8月13日星巴克突然宣布换帅，股价大涨25%，Chipotle跌了8%。<span class="src">[来源：同上 L16]</span></p>
+  <p><strong>拆解①：</strong>星巴克不是在卖咖啡，是在卖"第三空间"。瑞幸是"拿了就走"的效率模型，星巴克是"坐下来就不想走"的体验模型。中国6000→9000店目标自我矛盾——低线城市无法复制一线单店收入。<span class="src">[来源：同上 L26]</span></p>
+  <p><strong>拆解②：</strong>纳思瀚被舒尔茨的"重塑计划"绑住了手脚。三大指标全线下滑。他被交给不可能完成的任务——而且这个任务不是他自己定的。<span class="src">[来源：同上 L28]</span></p>
+
+  <div class="tool">
+    <div class="tn">工具一：创始人阴影下的继任陷阱检测</div>
+    <div class="td">三个信号：①CEO在创始人和外部空降之间反复摇摆→创始人从未真正放手；②创始人离任后仍"事无巨细关注公司事务"→继任者没有独立决策空间；③继任者任期越来越短→创始人失去耐心的速度在加快。<span class="src">[来源：ep_082_蒸馏.md L48-50]</span></div>
+  </div>
+  <div class="tool">
+    <div class="tn">工具二：目标-权力匹配检查</div>
+    <div class="td">继任者被交给一个"不可能完成的目标"时，问三个问题：目标制定者和执行者是不是同一个人？执行者有没有修改目标的权力？如果目标来自创始人，创始人是否承担了目标的后果？<span class="src">[来源：同上 L28-34 推导]</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>规模化产出<span class="src">[来源：蒸馏产物目录 50+个文件验证]</span></h3>
+  <p>50+集蒸馏产物（ep_031-ep_091），每集3000-5000字结构化分析。从蒸馏中标准化提取100+个可复用商业分析工具，按六步法和叙事工艺组织。<span class="src">[来源：商业蒸馏方法论 §工具库索引]</span></p>
+</div>
+
+<a class="back" href="../../index.html" style="margin-top:16px">← 作品集</a>
+</div>
+</body>
+</html>
